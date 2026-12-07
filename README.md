@@ -20,6 +20,7 @@ L'objectif de ce projet est de développer un prototype capable de segmenter aut
 - NumPy
 - NiBabel
 - Matplotlib
+- JupyterNotebook/Vs Code
 
 ## État du projet
 
