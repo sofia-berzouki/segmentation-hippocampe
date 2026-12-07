@@ -12,7 +12,7 @@ L'IA ne remplace évidemment pas leur expertise, mais peut leur apporter une aid
 L'objectif de ce projet est de développer un prototype capable de segmenter automatiquement l'hippocampe sur des images IRM cérébrales, à l'aide d'une architecture U-Net.
 
 
-##**<span style="color:#000080;">Outils utilisés</span>**
+## Outils utilisés:
 
 - Python
 - PyTorch
