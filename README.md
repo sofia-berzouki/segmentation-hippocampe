@@ -1,14 +1,18 @@
-# Segmentation automatique de l'hippocampe sur IRM cérébrale
+# **Segmentation automatique de l'hippocampe sur IRM cérébrale**
 
-## Présentation
+## Présentation du projet:
 
-Projet personnel réalisé dans le cadre de mon BUT Informatique.
+L'hippocampe est une petite structure cérébrale située dans le lobe temporal, qui joue un rôle essentiel dans la mémoire et la formation de nos souvenirs!
 
-L'imagerie médicale est un domaine qui me fascine, notamment pour ses applications en médecine et les possibilités offertes par l'informatique et l'intelligence artificielle. Curieuse de découvrir ce domaine, j'ai choisi de réaliser ce projet afin d'apprendre à manipuler des images IRM cérébrales et à explorer l'utilisation du Deep Learning dans l'analyse d'images médicales.
+L'imagerie médicale est un domaine qui a attisé ma curiosité. L'informatique et l'intelligence artificielle offrent de nouvelles possibilités pour aider les médecins à analyser 
+les IRM et à délimiter certaines structures du cerveau.
 
-L'objectif est de développer un prototype de segmentation automatique de l'hippocampe à partir d'images IRM cérébrales, en utilisant le Deep Learning et une architecture U-Net.
+L'IA ne remplace évidemment pas leur expertise, mais peut leur apporter une aide précieuse. C'est ce qui m'a donné envie de découvrir le Deep Learning et de voir ce qu'il est possible de faire avec ces technologies.
 
-## Technologies
+L'objectif de ce projet est de développer un prototype capable de segmenter automatiquement l'hippocampe sur des images IRM cérébrales, à l'aide d'une architecture U-Net.
+
+
+##**<span style="color:#000080;">Outils utilisés</span>**
 
 - Python
 - PyTorch
@@ -19,4 +23,4 @@ L'objectif est de développer un prototype de segmentation automatique de l'hipp
 
 ## État du projet
 
-En cours de développement.
+***En cours de développement..***
