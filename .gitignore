@@ -1,0 +1,10 @@
+.venv/
+__pycache__/
+.ipynb_checkpoints/
+
+donnees/
+modeles/
+*.nii
+*.nii.gz
+
+.DS_Store
